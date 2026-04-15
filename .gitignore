@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.skylrk_soldout_state.json
+*.log
+.DS_Store
